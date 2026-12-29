@@ -1,0 +1,50 @@
+{
+  "startup_time_sec": 0.000114,
+  "results": [
+    {
+      "id": 1,
+      "question": "شرکت آریا در چه سالی تاسیس شده است؟",
+      "answer": "شرکت آریا در سال ۱۳۹۵ تأسیس شده است.",
+      "latency_sec": 6.0719,
+      "input_tokens": 254,
+      "output_tokens": 13,
+      "total_tokens": 267
+    },
+    {
+      "id": 2,
+      "question": "محصول اصلی شرکت چیست؟",
+      "answer": "محصول شرکت آریا، سامانۀ هوشمند آوا است.",
+      "latency_sec": 0.771,
+      "input_tokens": 248,
+      "output_tokens": 14,
+      "total_tokens": 262
+    },
+    {
+      "id": 3,
+      "question": "سامانه آوا با چه زبانی توسعه داده شده است؟",
+      "answer": "سامانۀ آوا با استفاده از زبان Python توسعه داده می‌شود.",
+      "latency_sec": 0.5702,
+      "input_tokens": 255,
+      "output_tokens": 14,
+      "total_tokens": 269
+    },
+    {
+      "id": 4,
+      "question": "مدیر تیم هوش مصنوعی چه کسی است؟",
+      "answer": "خانم نادری",
+      "latency_sec": 0.7353,
+      "input_tokens": 251,
+      "output_tokens": 4,
+      "total_tokens": 255
+    },
+    {
+      "id": 5,
+      "question": "خانم نادری در کدام دانشگاه تحصیل کرده است؟",
+      "answer": "دانشگاه تهران",
+      "latency_sec": 0.5578,
+      "input_tokens": 252,
+      "output_tokens": 4,
+      "total_tokens": 256
+    }
+  ]
+}
