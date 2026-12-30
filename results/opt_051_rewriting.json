@@ -1,0 +1,117 @@
+[
+  {
+    "id": "opt_q1",
+    "raw_question": "با چه زبانی پیاده‌سازی شده؟",
+    "rewritten_question": "سامانۀ هوشمند آوا با چه زبانی پیاده‌سازی شده است؟",
+    "expansions": [
+      "تکنولوژی پیاده‌سازی سامانه هوشمند آوا",
+      "زبان برنامه نویسی ربات آوا",
+      "Ava smart system source code language",
+      "فناوری‌های سامانه هوشمند آوا"
+    ],
+    "expected_doc_id": "doc_03",
+    "raw_top3_ids": [
+      "doc_04",
+      "doc_02",
+      "doc_01"
+    ],
+    "optimized_top3_ids": [
+      "doc_02",
+      "doc_03",
+      "doc_04"
+    ],
+    "improved_hit": true
+  },
+  {
+    "id": "opt_q2",
+    "raw_question": "مدیرش کیست؟",
+    "rewritten_question": "مدیر تیم هوش مصنوعی توسعه‌دهنده آوا کیست؟",
+    "expansions": [
+      "مدیر تیم هوش مصنوعی آوا",
+      "رهبر پروژه هوش مصنوعی آوا",
+      "head of AI team Ava",
+      "مدیر توسعه آوا AI"
+    ],
+    "expected_doc_id": "doc_05",
+    "raw_top3_ids": [
+      "doc_01",
+      "doc_02",
+      "doc_03"
+    ],
+    "optimized_top3_ids": [
+      "doc_05",
+      "doc_04",
+      "doc_03"
+    ],
+    "improved_hit": true
+  },
+  {
+    "id": "opt_q3",
+    "raw_question": "ایشون کجا درس خوندن؟",
+    "rewritten_question": "خانم نادری کجا درس خوانده است؟",
+    "expansions": [
+      "تحصیلات خانم نادری",
+      "دانشگاه محل تحصیل خانم نادری",
+      "بیوگرافی تحصیلی خانم نادری",
+      "مدرک تحصیلی خانم نادری"
+    ],
+    "expected_doc_id": "doc_06",
+    "raw_top3_ids": [
+      "doc_01",
+      "doc_02",
+      "doc_03"
+    ],
+    "optimized_top3_ids": [
+      "doc_06",
+      "doc_05",
+      "doc_01"
+    ],
+    "improved_hit": true
+  },
+  {
+    "id": "opt_q4",
+    "raw_question": "این مجموعه از کی شروع به کار کرد؟",
+    "rewritten_question": "شرکت آریا از چه تاریخی فعالیت خود را آغاز کرد؟",
+    "expansions": [
+      "تاریخ تاسیس شرکت آریا",
+      "زمان شروع فعالیت شرکت آریا",
+      "تاریخ شروع به کار شرکت آریا",
+      "آغاز فعالیت شرکت آریا چه تاریخی بود"
+    ],
+    "expected_doc_id": "doc_01",
+    "raw_top3_ids": [
+      "doc_01",
+      "doc_02",
+      "doc_03"
+    ],
+    "optimized_top3_ids": [
+      "doc_01",
+      "doc_10",
+      "doc_07"
+    ],
+    "improved_hit": true
+  },
+  {
+    "id": "opt_q5",
+    "raw_question": "بخش نگهداری رمزنگاری اطلاعات چه نام دارد؟",
+    "rewritten_question": "بخش نگهداری رمزنگاری اطلاعات چه نام دارد؟",
+    "expansions": [
+      "Key Management Service",
+      "ماژول امنیتی سخت‌افزاری",
+      "مدیریت کلید رمزنگاری",
+      "Cryptographic Key Management"
+    ],
+    "expected_doc_id": "doc_09",
+    "raw_top3_ids": [
+      "doc_02",
+      "doc_09",
+      "doc_12"
+    ],
+    "optimized_top3_ids": [
+      "doc_09",
+      "doc_02",
+      "doc_12"
+    ],
+    "improved_hit": true
+  }
+]
