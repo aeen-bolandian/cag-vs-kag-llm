@@ -61,14 +61,17 @@ class GeminiClient:
                 break
             except Exception as exc:
                 err_msg = str(exc)
-                is_rate_limit = (
-                    "429" in err_msg or "RESOURCE_EXHAUSTED" in err_msg
+                is_transient_error = (
+                    "429" in err_msg
+                    or "RESOURCE_EXHAUSTED" in err_msg
+                    or "503" in err_msg
+                    or "UNAVAILABLE" in err_msg
                 )
-                if is_rate_limit and attempt < max_retries - 1:
+                if is_transient_error and attempt < max_retries - 1:
+                    err_code = "429" if ("429" in err_msg or "RESOURCE_EXHAUSTED" in err_msg) else "503"
                     print(
-                        f"  [Rate Limit] مکث ۲۰ ثانیه‌ای پیش از تلاش مجدد "
-                        f"({attempt + 1}/{max_retries})...",
-                        flush=True,
+                        f"  [API Retry] خطای موقت ({err_code}) مکث ۲۰ ثانیه ای پیش از تلاش مجدد: ({attempt + 1}/{max_retries})...",
+                        flush=True
                     )
                     time.sleep(20)
                     continue
