@@ -1,0 +1,168 @@
+{
+  "num_runs_per_question": 3,
+  "cag_startup_time_sec": 0.000135,
+  "kag_startup_time_sec": 0.000646,
+  "results": [
+    {
+      "id": "q1",
+      "category": "direct",
+      "question": "شرکت آریا چه زمانی تأسیس شد؟",
+      "reference": "۱۳۹۵",
+      "cag": {
+        "answer": "شرکت آریا در سال ۱۳۹۵ تأسیس شده است.",
+        "avg_latency_sec": 2.4455,
+        "avg_input_tokens": 251,
+        "avg_output_tokens": 13
+      },
+      "kag": {
+        "answer": "۱۳۹۵",
+        "evidence_path": [
+          "(آریا --[دارای محصول]--> (آوا))",
+          "(آوا --[توسعه‌یافته با]--> (Python))",
+          "(تیم هوش مصنوعی --[توسعه‌دهندۀ]--> (آوا))"
+        ],
+        "avg_latency_sec": 3.8887,
+        "avg_input_tokens": 300,
+        "avg_output_tokens": 3
+      }
+    },
+    {
+      "id": "q2",
+      "category": "direct",
+      "question": "محصول شرکت چیست؟",
+      "reference": "سامانۀ هوشمند آوا",
+      "cag": {
+        "answer": "محصول شرکت آریا، سامانۀ هوشمند آوا است.",
+        "avg_latency_sec": 4.4305,
+        "avg_input_tokens": 247,
+        "avg_output_tokens": 11
+      },
+      "kag": {
+        "answer": "آوا (سامانه هوشمند آوا)",
+        "evidence_path": [
+          "(آریا --[دارای محصول]--> (آوا))",
+          "(آوا --[توسعه‌یافته با]--> (Python))",
+          "(تیم هوش مصنوعی --[توسعه‌دهندۀ]--> (آوا))"
+        ],
+        "avg_latency_sec": 2.5169,
+        "avg_input_tokens": 296,
+        "avg_output_tokens": 13.3
+      }
+    },
+    {
+      "id": "q3",
+      "category": "direct",
+      "question": "مدیر تیم هوش مصنوعی کیست؟",
+      "reference": "خانم نادری",
+      "cag": {
+        "answer": "خانم نادری",
+        "avg_latency_sec": 0.9476,
+        "avg_input_tokens": 250,
+        "avg_output_tokens": 4
+      },
+      "kag": {
+        "answer": "نادری",
+        "evidence_path": [
+          "(تیم هوش مصنوعی --[توسعه‌دهندۀ]--> (آوا))",
+          "(نادری --[مدیر]--> (تیم هوش مصنوعی))",
+          "(آوا --[توسعه‌یافته با]--> (Python))",
+          "(آریا --[دارای محصول]--> (آوا))",
+          "(نادری --[تحصیلکرده در]--> (دانشگاه تهران))"
+        ],
+        "avg_latency_sec": 0.8143,
+        "avg_input_tokens": 351,
+        "avg_output_tokens": 2
+      }
+    },
+    {
+      "id": "q4",
+      "category": "multi_hop",
+      "question": "مدیر تیم توسعه‌دهندۀ آوا کجا تحصیل کرده است؟",
+      "reference": "دانشگاه تهران",
+      "cag": {
+        "answer": "دانشگاه تهران",
+        "avg_latency_sec": 1.7632,
+        "avg_input_tokens": 256,
+        "avg_output_tokens": 20
+      },
+      "kag": {
+        "answer": "دانشگاه تهران",
+        "evidence_path": [
+          "(تیم هوش مصنوعی --[توسعه‌دهندۀ]--> (آوا))",
+          "(نادری --[مدیر]--> (تیم هوش مصنوعی))",
+          "(نادری --[تحصیلکرده در]--> (دانشگاه تهران))"
+        ],
+        "avg_latency_sec": 4.4561,
+        "avg_input_tokens": 229,
+        "avg_output_tokens": 4
+      }
+    },
+    {
+      "id": "q5",
+      "category": "multi_hop",
+      "question": "آیا شرکت آریا محصول مبتنی بر Python دارد؟",
+      "reference": "بله، سامانۀ هوشمند آوا با زبان Python توسعه داده می‌شود.",
+      "cag": {
+        "answer": "بله، شرکت آریا سامانۀ هوشمند آوا را دارد که با استفاده از زبان Python توسعه داده می‌شود.",
+        "avg_latency_sec": 2.8273,
+        "avg_input_tokens": 253,
+        "avg_output_tokens": 25
+      },
+      "kag": {
+        "answer": "بله، آریا محصولی (آوا) دارد که با Python توسعه یافته است.",
+        "evidence_path": [
+          "(آریا --[دارای محصول]--> (آوا))",
+          "(آوا --[توسعه‌یافته با]--> (Python))"
+        ],
+        "avg_latency_sec": 2.4506,
+        "avg_input_tokens": 201,
+        "avg_output_tokens": 13.7
+      }
+    },
+    {
+      "id": "q6",
+      "category": "complex",
+      "question": "چه کسی مسئول توسعۀ آواست و مدیر او کیست؟",
+      "reference": "تیم هوش مصنوعی مسئول توسعۀ آواست و مدیر آن خانم نادری است.",
+      "cag": {
+        "answer": "تیم هوش مصنوعی شرکت مسئول توسعۀ سامانۀ آوا است و مدیر تیم هوش مصنوعی خانم نادری است.",
+        "avg_latency_sec": 5.5408,
+        "avg_input_tokens": 257,
+        "avg_output_tokens": 26.3
+      },
+      "kag": {
+        "answer": "توسعه‌دهندۀ آوا «تیم هوش مصنوعی» است و مدیر تیم هوش مصنوعی «نادری» است.",
+        "evidence_path": [
+          "(تیم هوش مصنوعی --[توسعه‌دهندۀ]--> (آوا))",
+          "(نادری --[مدیر]--> (تیم هوش مصنوعی))"
+        ],
+        "avg_latency_sec": 1.1725,
+        "avg_input_tokens": 210,
+        "avg_output_tokens": 26.3
+      }
+    },
+    {
+      "id": "q7",
+      "category": "out_of_knowledge",
+      "question": "نام شعبۀ شرکت در کدام شهر است؟",
+      "reference": "اطلاعات کافی در دانش موجود نیست.",
+      "cag": {
+        "answer": "اطلاعات کافی در دانش موجود نیست",
+        "avg_latency_sec": 1.479,
+        "avg_input_tokens": 251,
+        "avg_output_tokens": 8
+      },
+      "kag": {
+        "answer": "اطلاعات کافی در دانش موجود نیست.",
+        "evidence_path": [
+          "(آریا --[دارای محصول]--> (آوا))",
+          "(آوا --[توسعه‌یافته با]--> (Python))",
+          "(تیم هوش مصنوعی --[توسعه‌دهندۀ]--> (آوا))"
+        ],
+        "avg_latency_sec": 3.2635,
+        "avg_input_tokens": 300,
+        "avg_output_tokens": 9
+      }
+    }
+  ]
+}
