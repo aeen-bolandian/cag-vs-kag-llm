@@ -1,0 +1,232 @@
+[
+  {
+    "id": "mq_1",
+    "question": "سامانۀ هوشمند آوا با چه زبانی توسعه داده می‌شود؟",
+    "expected_doc_id": "doc_03",
+    "multi_query": {
+      "variants": [
+        "سیستم هوشمند آوا با چه زبان برنامه‌نویسی پیاده‌سازی شده است؟",
+        "فناوری و زبان به کار رفته در ساخت سامانه هوشمند آوا چیست؟",
+        "کدنویسی پلتفرم هوشمند آوا با استفاده از چه زبانی انجام گرفته است؟"
+      ],
+      "single_query_count": 5,
+      "total_raw_hits": 20,
+      "unique_merged_count": 7,
+      "target_in_single": true,
+      "target_in_merged": true
+    },
+    "reranking": {
+      "initial_10_ids": [
+        "doc_09",
+        "doc_02",
+        "doc_03",
+        "doc_04",
+        "doc_08",
+        "doc_01",
+        "doc_11",
+        "doc_05",
+        "doc_07",
+        "doc_06"
+      ],
+      "initial_top3_ids": [
+        "doc_09",
+        "doc_02",
+        "doc_03"
+      ],
+      "reranked_top3_ids": [
+        "doc_03",
+        "doc_04",
+        "doc_02"
+      ],
+      "reranked_scores": {
+        "doc_03": 10.0,
+        "doc_04": 2.5,
+        "doc_02": 1.0
+      }
+    }
+  },
+  {
+    "id": "mq_2",
+    "question": "چه تیمی مسئول ساخت محصول شرکت آریا است و مدیرش کیست؟",
+    "expected_doc_id": "doc_05",
+    "multi_query": {
+      "variants": [
+        "تیم سازنده محصول شرکت آریا چه نام دارد و چه کسی مدیریت آن را بر عهده دارد؟",
+        "مسئولیت توسعه محصول شرکت آریا با کدام گروه است و سرپرست آن کیست؟",
+        "چه بخشی در شرکت آریا محصول را تولید کرده و مدیر آن چه کسی است؟"
+      ],
+      "single_query_count": 5,
+      "total_raw_hits": 20,
+      "unique_merged_count": 8,
+      "target_in_single": false,
+      "target_in_merged": true
+    },
+    "reranking": {
+      "initial_10_ids": [
+        "doc_03",
+        "doc_10",
+        "doc_01",
+        "doc_07",
+        "doc_04",
+        "doc_02",
+        "doc_08",
+        "doc_05",
+        "doc_12",
+        "doc_11"
+      ],
+      "initial_top3_ids": [
+        "doc_03",
+        "doc_10",
+        "doc_01"
+      ],
+      "reranked_top3_ids": [
+        "doc_04",
+        "doc_05",
+        "doc_02"
+      ],
+      "reranked_scores": {
+        "doc_04": 7.0,
+        "doc_05": 7.0,
+        "doc_02": 3.0
+      }
+    }
+  },
+  {
+    "id": "mq_3",
+    "question": "سوابق تحصیلی مدیر تیم هوش مصنوعی در کدام دانشگاه است؟",
+    "expected_doc_id": "doc_06",
+    "multi_query": {
+      "variants": [
+        "مدیر تیم هوش مصنوعی در چه دانشگاهی درس خوانده است؟",
+        "پیشینه تحصیلی سرپرست گروه هوش مصنوعی مربوط به کدام دانشگاه است؟",
+        "مدرک دانشگاهی مدیر پروژه هوش مصنوعی از کجاست؟"
+      ],
+      "single_query_count": 5,
+      "total_raw_hits": 20,
+      "unique_merged_count": 7,
+      "target_in_single": true,
+      "target_in_merged": true
+    },
+    "reranking": {
+      "initial_10_ids": [
+        "doc_05",
+        "doc_06",
+        "doc_04",
+        "doc_12",
+        "doc_01",
+        "doc_02",
+        "doc_03",
+        "doc_07",
+        "doc_08",
+        "doc_09"
+      ],
+      "initial_top3_ids": [
+        "doc_05",
+        "doc_06",
+        "doc_04"
+      ],
+      "reranked_top3_ids": [
+        "doc_06",
+        "doc_05",
+        "doc_04"
+      ],
+      "reranked_scores": {
+        "doc_06": 10.0,
+        "doc_05": 5.0,
+        "doc_04": 2.0
+      }
+    }
+  },
+  {
+    "id": "mq_4",
+    "question": "محصولات نرم‌افزاری آریا قبل از انتشار چطور بررسی می‌شوند؟",
+    "expected_doc_id": "doc_07",
+    "multi_query": {
+      "variants": [
+        "فرآیند کنترل کیفیت و تست نرم‌افزارهای شرکت آریا چگونه انجام می‌شود؟",
+        "روش‌های ارزیابی و بازبینی برنامه‌های تولیدی آریا پیش از عرضه چیست؟",
+        "مراحل تست و تست‌پذیری محصولات شرکت آریا پیش از ارائه به بازار چیست؟"
+      ],
+      "single_query_count": 5,
+      "total_raw_hits": 20,
+      "unique_merged_count": 9,
+      "target_in_single": true,
+      "target_in_merged": true
+    },
+    "reranking": {
+      "initial_10_ids": [
+        "doc_07",
+        "doc_11",
+        "doc_01",
+        "doc_10",
+        "doc_08",
+        "doc_05",
+        "doc_03",
+        "doc_04",
+        "doc_09",
+        "doc_02"
+      ],
+      "initial_top3_ids": [
+        "doc_07",
+        "doc_11",
+        "doc_01"
+      ],
+      "reranked_top3_ids": [
+        "doc_07",
+        "doc_11",
+        "doc_02"
+      ],
+      "reranked_scores": {
+        "doc_07": 10.0,
+        "doc_11": 1.5,
+        "doc_02": 1.0
+      }
+    }
+  },
+  {
+    "id": "mq_5",
+    "question": "آوا برای حفاظت از اطلاعات کاربران چه روشی دارد؟",
+    "expected_doc_id": "doc_09",
+    "multi_query": {
+      "variants": [
+        "روش‌های آوا در صیانت از حریم خصوصی و داده‌های کاربران چیست؟",
+        "سیاست حفظ حریم خصوصی و امنیت اطلاعات در شرکت آوا چگونه است؟",
+        "آوا برای امنیت و ایمنی داده‌های اعضا از چه راهکارهایی استفاده می‌کند؟"
+      ],
+      "single_query_count": 5,
+      "total_raw_hits": 20,
+      "unique_merged_count": 9,
+      "target_in_single": true,
+      "target_in_merged": true
+    },
+    "reranking": {
+      "initial_10_ids": [
+        "doc_09",
+        "doc_02",
+        "doc_03",
+        "doc_04",
+        "doc_12",
+        "doc_11",
+        "doc_10",
+        "doc_06",
+        "doc_08",
+        "doc_01"
+      ],
+      "initial_top3_ids": [
+        "doc_09",
+        "doc_02",
+        "doc_03"
+      ],
+      "reranked_top3_ids": [
+        "doc_09",
+        "doc_02",
+        "doc_03"
+      ],
+      "reranked_scores": {
+        "doc_09": 10.0,
+        "doc_02": 3.0,
+        "doc_03": 0.0
+      }
+    }
+  }
+]
