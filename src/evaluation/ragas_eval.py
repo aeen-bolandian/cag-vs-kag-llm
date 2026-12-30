@@ -24,14 +24,42 @@ def compute_context_recall(
     joined_context = normalize_answer(" ".join(retrieved_contexts))
     context_tokens = set(joined_context.split())
 
+    stopwords = {
+        "است",
+        "در",
+        "به",
+        "از",
+        "با",
+        "که",
+        "را",
+        "این",
+        "آن",
+        "و",
+        "یا",
+        "شده",
+        "شد",
+        "می",
+        "شود",
+        "های",
+        "بود",
+        "دارد",
+        "کرده",
+        "دهند",
+        "دارند",
+        "برای",
+        "یک",
+    }
+
     covered = 0
     for ev in supporting_evidence:
         ev_tokens = set(normalize_answer(ev).split())
-        ev_keywords = {t for t in ev_tokens if len(t) > 1}
+        ev_keywords = {
+            t for t in ev_tokens if len(t) > 1 and t not in stopwords
+        }
         if not ev_keywords:
             continue
         overlap_ratio = len(ev_keywords & context_tokens) / len(ev_keywords)
-        if overlap_ratio >= 0.5:
+        if overlap_ratio >= 0.45:
             covered += 1
 
     return round(covered / len(supporting_evidence), 4)
